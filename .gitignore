@@ -1,0 +1,9 @@
+node_modules/
+profile/
+output/
+*.png
+!chrome-extension/icons/*.png
+*.log
+.env
+.env.*
+chrome-extension/config.json

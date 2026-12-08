@@ -1,0 +1,10 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+        "web-pilot": {
+            "type": "local",
+            "command": ["node", "./src/chrome-server.mjs"],
+            "enabled": true
+        }
+    }
+}

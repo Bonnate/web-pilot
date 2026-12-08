@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "web-pilot": {
+      "command": "node",
+      "args": ["src/chrome-server.mjs"]
+    }
+  }
+}

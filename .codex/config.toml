@@ -1,0 +1,4 @@
+[mcp_servers.web-pilot]
+command = "node"
+args = ["src/chrome-server.mjs"]
+cwd = "."

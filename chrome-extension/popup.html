@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; --muted: #64748b; --card: rgba(100,116,139,.12); }
+  body { width: 280px; margin: 0; padding: 16px; font: 13px/1.5 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  header img { width: 32px; height: 32px; }
+  h1 { font-size: 15px; margin: 0; }
+  #state { margin: 0; color: var(--muted); font-size: 12px; }
+  label { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 10px; background: var(--card); font-weight: 600; }
+  input { appearance: none; width: 36px; height: 20px; margin: 0; border-radius: 10px; background: #94a3b8; position: relative; cursor: pointer; }
+  input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left .15s; }
+  input:checked { background: #4f8ff7; }
+  input:checked::after { left: 18px; }
+  p.hint { margin: 10px 2px 0; color: var(--muted); font-size: 12px; }
+</style>
+<header>
+  <img src="icons/128.png" alt="">
+  <div><h1>Web Pilot</h1><p id="state"></p></div>
+</header>
+<label><span id="toggle"></span> <input type="checkbox" id="enabled"></label>
+<p class="hint" id="hint"></p>
+<script src="popup.js"></script>
+</html>
