@@ -83,3 +83,10 @@ Tested on Windows 11 with Chrome. macOS and Linux are untested.
 
 Apache-2.0. Unofficial project, not affiliated with Google, Anthropic, OpenAI or
 OpenCode.
+
+## More tools
+
+- [Claude Account Switcher](https://github.com/Bonnate/claude-account-tray)
+- [Claude Session Move](https://github.com/Bonnate/claude-session-share)
+- [Antigravity Account Manager](https://github.com/Bonnate/antigravity-account-tray)
+- [Instagram Downloader](https://github.com/Bonnate/instagram-downloader)
